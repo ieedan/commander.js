@@ -706,6 +706,11 @@ export class Command {
   addOption(option: Option): this;
 
   /**
+   * Add multiple options.
+   */
+  addOptions(...options: Option[]): this;
+
+  /**
    * Whether to store option values as properties on command object,
    * or store separately (specify false). In both cases the option values can be accessed using .opts().
    *

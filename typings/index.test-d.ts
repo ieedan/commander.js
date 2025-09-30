@@ -286,6 +286,11 @@ expectType<commander.Command>(
   program.addOption(new commander.Option('-s,--simple')),
 );
 
+// addOption
+expectType<commander.Command>(
+  program.addOptions(new commander.Option('-s,--simple')),
+);
+
 // storeOptionsAsProperties
 expectType<commander.Command & commander.OptionValues>(
   program.storeOptionsAsProperties(),
